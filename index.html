@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Study Plan</title>
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- Navbar -->
+    <div class="container mx-auto px-4">
+        <div class="navbar bg-base-100">
+
+            <div class="flex-1">
+                <a href="index.html" class="btn btn-ghost text-xl sm:text-2xl font-bold">
+                    Study Plan
+                </a>
+            </div>
+
+            <div class="flex-none">
+                <ul class="menu menu-horizontal px-1">
+                    <li>
+                        <details>
+                            <summary class="text-lg sm:text-2xl font-bold">
+                                Parent
+                            </summary>
+
+                            <ul class="bg-base-100 rounded-t-none my-4 p-2 z-20">
+                                <li class="linked">
+                                    <a href="profile.html">my detail page</a>
+                                </li>
+                            </ul>
+                        </details>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Banner Section -->
+
+    <section class="banner-main container mx-auto flex flex-col md:flex-row items-center gap-8 px-4 py-10">
+
+        <!-- Banner Text -->
+        <div class="banner w-full md:w-1/2 text-center md:text-left">
+
+            <h2 class="text-3xl sm:text-4xl font-bold bg-clip-text text-transparent drop-shadow-lg">
+                Plan Your Study, Achieve Your Goals.
+            </h2>
+
+            <p class="font-semibold mt-4 text-sm sm:text-base">
+                I believe every small step brings me closer to success. I create daily study plans,
+                manage my time wisely, and stay focused on my goals. By tracking my progress,
+                learning from mistakes, and maintaining consistency, I aim to improve myself
+                every day and build a successful future through dedication and hard work.
+            </p>
+
+            <div class="mt-5">
+                <form action="profile.html" method="get">
+                    <button onclick="handel()" type="submit" class="btnn">
+                        View Detail
+                    </button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Banner Image -->
+        <div class="w-full md:w-1/2 flex justify-center items-center">
+            <img class="img w-full max-w-xs sm:max-w-sm md:max-w-md h-auto object-cover" src="/images/me.png"
+                alt="My Photo">
+        </div>
+
+    </section>
+
+
+
+    <!-- All Book Card -->
+    <section class="card-box container mx-auto px-4 my-10">
+
+        <h3 class="had text-2xl text-center sm:text-left">
+            All Book Data
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6 container">
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Database Management System
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">10</span>
+                </p>
+            </div>
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Sensor and IoT System
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">10</span>
+                </p>
+            </div>
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Computer Networking
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">10</span>
+                </p>
+            </div>
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Microcontroller Based System Design and Development
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">10</span>
+                </p>
+            </div>
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Industrial Management
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">10</span>
+                </p>
+            </div>
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Surveillance Security System
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">5</span>
+                </p>
+            </div>
+
+            <div class="bg-white card rounded-xl shadow-md border border-gray-200 p-5">
+                <h2 class="text-xl font-bold text-gray-800">
+                    Principles of Marketing
+                </h2>
+                <p class="text-gray-500 mt-3">
+                    Total Chapters:
+                    <span class="font-semibold text-indigo-600">10</span>
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Weekly Study Routine -->
+    <section class="my-10 px-4 container mx-auto big">
+
+        <h2 class="text-xl sm:text-2xl font-bold text-gray-800 mb-6 text-center">
+            Weekly Study Routine
+        </h2>
+
+        <div class="overflow-x-auto rounded-xl shadow-lg border border-gray-200 p-3 sm:p-6">
+
+            <table class="w-full min-w-[600px] text-left bg-white">
+
+                <thead class="bg-indigo-600 text-white">
+                    <tr>
+                        <th class="px-4 sm:px-6 py-4 rotin">Subject</th>
+                        <th class="px-4 sm:px-6 py-4 rotin">Time</th>
+                        <th class="px-4 sm:px-6 py-4 rotin">Day</th>
+                    </tr>
+                </thead>
+
+                <tbody class="divide-y divide-gray-200 text-gray-700">
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Database Management System</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Sunday</td>
+                    </tr>
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Sensor and IoT System</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Monday</td>
+                    </tr>
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Computer Networking</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Tuesday</td>
+                    </tr>
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Microcontroller Based System Design and
+                            Development</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Wednesday</td>
+                    </tr>
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Industrial Management</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Thursday</td>
+                    </tr>
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Surveillance Security System</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Friday</td>
+                    </tr>
+
+                    <tr class="hover:bg-indigo-50">
+                        <td class="px-4 sm:px-6 py-4 font-medium rotin">Principles of Marketing</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">8:00 PM - 9:00 PM</td>
+                        <td class="px-4 sm:px-6 py-4 rotin">Saturday</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-16 footer">
+
+        <div class="container mx-auto px-6 py-12">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Logo & Description -->
+                <div>
+                    <h2 class="text-2xl font-bold text-indigo-400">
+                        StudyPlan
+                    </h2>
+
+                    <p class="text-gray-400 mt-4 leading-7">
+                        Plan your study, manage your time, track your progress
+                        and achieve your academic goals.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-indigo-400">Home</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">Books</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">Study Routine</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">Progress</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+
+                    <ul class="space-y-3 text-gray-400">
+                        <li>Email: support@studyplan.com</li>
+                        <li>Phone: +880 1234-567890</li>
+                        <li>Location: Bangladesh</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center">
+
+                <p class="text-gray-400 text-sm">
+                    © 2026 StudyPlan. All Rights Reserved.
+                </p>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Designed with ❤️ for better learning.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script>
+        function handel() {
+            alert('detail');
+        }
+    </script>
+
+</body>
+
+</html>
